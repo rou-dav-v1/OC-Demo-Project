@@ -1,0 +1,15 @@
+com\egov\oc\model\OCResponse$OCResponseBuilder.class
+com\egov\oc\controller\OCController.class
+com\egov\oc\specification\OCSpecification.class
+com\egov\oc\service\OCService.class
+com\egov\oc\mapper\OCMapperImpl.class
+com\egov\oc\mapper\OCMapper.class
+com\egov\oc\entity\OCEntity.class
+com\egov\oc\model\OCRequest$OCRequestBuilder.class
+com\egov\oc\model\OCRequest.class
+com\egov\oc\repository\OCRepository.class
+com\egov\oc\model\OCResponse.class
+com\egov\oc\entity\OCEntity$OCEntityBuilder.class
+com\egov\oc\service\impl\OCServiceImpl.class
+com\egov\oc\OcServiceApplication.class
+com\egov\oc\model\OCSearchCriteria.class

@@ -1,0 +1,11 @@
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\model\OCRequest.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\OcServiceApplication.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\specification\OCSpecification.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\controller\OCController.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\entity\OCEntity.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\service\OCService.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\service\impl\OCServiceImpl.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\model\OCResponse.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\mapper\OCMapper.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\repository\OCRepository.java
+G:\WorkSpace\oc-service\src\main\java\com\egov\oc\model\OCSearchCriteria.java
